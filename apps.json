@@ -16,18 +16,18 @@
       "manifestUrl": "https://raw.githubusercontent.com/kostasntamas/2048-webos-releases/main/com.kostas.game2048.manifest.json",
       "manifest": {
         "id": "com.kostas.game2048",
-        "version": "1.2.0",
+        "version": "1.2.1",
         "type": "web",
         "title": "2048 Game by me",
         "appDescription": "2048 with full TV remote and Magic Remote support, multi-step animated undo, no ads or analytics.",
         "iconUri": "https://raw.githubusercontent.com/kostasntamas/2048-webos-releases/main/icon.png",
         "sourceUrl": "https://github.com/kostasntamas/2048-webos-releases",
         "rootRequired": false,
-        "ipkUrl": "https://raw.githubusercontent.com/kostasntamas/2048-webos-releases/main/packages/com.kostas.game2048_1.2.0_all.ipk",
+        "ipkUrl": "https://raw.githubusercontent.com/kostasntamas/2048-webos-releases/main/packages/com.kostas.game2048_1.2.1_all.ipk",
         "ipkHash": {
-          "sha256": "0424872dd6f01e7eb772a2151ae4c491baef15e9fdd80f4b06c7259f48c6b6ae"
+          "sha256": "11f4810ad18e6081dd655a9bf3c04238c72e6e4d58456bb591f2dc920e6646bd"
         },
-        "ipkSize": 359628
+        "ipkSize": 359490
       }
     }
   ]
